@@ -1,0 +1,12 @@
+# Secrets / credentials — never commit
+*.env
+*cookie*
+*secret*
+*token*
+.leetcode_cookies*
+
+# OS / editor cruft
+.DS_Store
+.kiro/
+.vscode/
+*.swp
